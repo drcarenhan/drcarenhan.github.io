@@ -2,6 +2,9 @@
 
 
 ### News (recent outstanding news)
+*   Three of our papers are accepted at ICLR 2027 (Dec. 2026)
+*   Our paper is accepted at AAAI 2027 (Dec. 2026)
+*   Our paper is accepted at WACV 2027 (Nov. 2026)
 *   Two of our papers are accepted at NeurIPS 2026 (Oct. 2026)
 *   Two of our papers are accepted at EMNLP 2026 (Sep. 2026)
 *   Our paper is accepted at KDD 2026 (May. 2026)
